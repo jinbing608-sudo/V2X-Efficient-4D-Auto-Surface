@@ -1,0 +1,30 @@
+# Python & Build Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# Datasets, Checkpoints & Large Outputs
+data/
+datasets/
+*.pt
+*.pth
+*.ckpt
+*.ply
+*.npz
+*.npy
+*.tfrecord
+*.zip
+*.tar.gz
+outputs/
+logs/
+wandb/
+
+# Local IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+.env
